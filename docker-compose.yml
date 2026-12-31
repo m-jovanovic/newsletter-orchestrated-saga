@@ -1,12 +1,12 @@
 version: '3.4'
 
 services:
-  newsleter-api:
-    image: ${DOCKER_REGISTRY-}webapi
+  newsletter-api:
+    image: ${DOCKER_REGISTRY-}newsletterapi
     container_name: newsletter_api
     build:
       context: .
-      dockerfile: WebApi/Dockerfile
+      dockerfile: Newsletter.Api/Dockerfile
 
   newsletter-db:
     image: mcr.microsoft.com/mssql/server:2019-latest
